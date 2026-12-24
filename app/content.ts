@@ -24,7 +24,9 @@ export function clock(time:string) {
   return (+hour % 12 || 12) + ':' + min + (+hour < 12 ? ' am' : ' pm')
 }
 export const hours = clock(business.hours.open) + ' to ' + clock(business.hours.close)
-export const site = new URL(process.env.SITE_URL || 'https://neighbourhood-gemmayze-beirut.sleek-ape-4609.chatgpt.site')
+// Vercel supplies its own production address. Set SITE_URL for any other host.
+const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL
+export const site = new URL(process.env.SITE_URL || (vercel ? 'https://' + vercel : 'https://neighborhood-psi.vercel.app'))
 export const structured = {
   '@context':'https://schema.org',
   '@type':'CafeOrCoffeeShop',

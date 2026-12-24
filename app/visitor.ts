@@ -26,7 +26,10 @@ function followMenu(row: HTMLElement) {
   anchors[0].setAttribute('aria-current', 'location')
   function sync() {
     const top = row.offsetHeight + 22
-    const index = Math.max(0, sections.findLastIndex(section => section.getBoundingClientRect().top <= top))
+    // On tall screens the page can end before the last group reaches the bar.
+    const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2
+    const index = atEnd ? sections.length - 1 :
+      Math.max(0, sections.findLastIndex(section => section.getBoundingClientRect().top <= top))
     if (index === current) return
     anchors[current]?.removeAttribute('aria-current')
     const link = anchors[index]

@@ -95,7 +95,7 @@ h1 span {display:block}
 }
 
 #visit {background:var(--blue);color:var(--paper)}
-.visit .directions {background:var(--paper);border-color:var(--paper)}
+.visit .directions {background:var(--paper);color:var(--ink);border-color:var(--paper)}
 .visit .directions:hover {background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .contact a {color:var(--paper)}
 .contact a:hover {text-decoration-thickness:3px}

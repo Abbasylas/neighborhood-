@@ -28,7 +28,7 @@ Serve the contents of `out/` at the root of a static web host. Assets use root-r
 - Set hours, contact details and directions in data/business.json. The status uses the daily schedule in the supplied time zone. Without JavaScript the daily hours remain visible.
 - Leave wholeCakeEnquiry.enabled false until the café confirms availability. Enabling it and rebuilding adds the enquiry form. The visitor reviews the draft in their own email application before sending. There is no order submission or server storage.
 - Replace images under images/photos with larger originals of the same framing, names and file types. Keep the manifest dimensions as the display bounds. The build creates WebP assets. Font licences are in public/fonts.
-- Set SITE_URL to a new absolute site origin before building for another host. Check the share image and structured data. The robots setting remains in app/layout.tsx until explicitly changed.
+- On Vercel the production address is picked up by itself. Set SITE_URL to a new absolute site origin before building for another host. Check the share image and structured data. The robots setting remains in app/layout.tsx until explicitly changed.
 
 ## Structure
 

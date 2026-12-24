@@ -1,0 +1,22 @@
+{
+  "name": "neighbourhood-beirut",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/photos.mjs && next dev --webpack",
+    "build": "node scripts/photos.mjs && next build --webpack && node scripts/static.mjs",
+    "test": "node --test tests/menu.test.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.9.3"
+  }
+}

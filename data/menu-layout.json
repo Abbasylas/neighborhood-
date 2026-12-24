@@ -1,0 +1,328 @@
+{
+  "note": "Display order. Every id exists in menu.json and appears exactly once. null = the cafe does not list that version.",
+  "groups": [
+    {
+      "id": "coffee",
+      "title": "Coffee",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "espresso",
+            "double-espresso",
+            "piccolo",
+            "cortado",
+            "flat-white",
+            "cappuccino",
+            "americano-1-shot",
+            "americano-2-shots",
+            "red-eye",
+            "cold-brew",
+            "affogato"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Lattes and chocolate",
+          "columns": [
+            "Hot",
+            "Iced"
+          ],
+          "rows": [
+            {
+              "label": "Latte",
+              "cells": [
+                "latte",
+                "iced-latte"
+              ]
+            },
+            {
+              "label": "Spanish",
+              "cells": [
+                "spanish-latte",
+                "iced-spanish-latte"
+              ]
+            },
+            {
+              "label": "Vanilla",
+              "cells": [
+                "vanilla-latte",
+                "iced-vanilla-latte"
+              ]
+            },
+            {
+              "label": "Caramel",
+              "cells": [
+                "caramel-latte",
+                "iced-caramel-latte"
+              ]
+            },
+            {
+              "label": "Caramel macchiato",
+              "cells": [
+                "caramel-macchiato",
+                "iced-caramel-macchiato"
+              ]
+            },
+            {
+              "label": "Cinnamon",
+              "cells": [
+                "cinnamon-latte",
+                "iced-cinnamon-latte"
+              ]
+            },
+            {
+              "label": "Ginger",
+              "cells": [
+                "ginger-latte",
+                "iced-ginger-latte"
+              ]
+            },
+            {
+              "label": "Turmeric",
+              "cells": [
+                "turmeric-latte",
+                "iced-turmeric-latte"
+              ]
+            },
+            {
+              "label": "Rose",
+              "cells": [
+                "rose-latte",
+                "iced-rose-latte"
+              ]
+            },
+            {
+              "label": "Lavender",
+              "cells": [
+                null,
+                "iced-lavender-latte"
+              ]
+            },
+            {
+              "label": "Pumpkin spice",
+              "cells": [
+                "pumpkin-spice-latte",
+                "iced-pumpkin-spice-latte"
+              ]
+            },
+            {
+              "label": "Gingerbread",
+              "cells": [
+                "gingerbread-latte",
+                null
+              ]
+            },
+            {
+              "label": "Popcorn",
+              "cells": [
+                "popcorn-latte",
+                "iced-popcorn-latte"
+              ]
+            },
+            {
+              "label": "Charcoal",
+              "cells": [
+                "charcoal-latte",
+                "iced-charcoal-latte"
+              ]
+            },
+            {
+              "label": "Matcha",
+              "cells": [
+                "matcha-latte",
+                "iced-matcha-latte"
+              ]
+            },
+            {
+              "label": "Mocha",
+              "cells": [
+                "mocha",
+                "iced-mocha"
+              ]
+            },
+            {
+              "label": "Chocolate",
+              "cells": [
+                "hot-chocolate",
+                "iced-chocolate"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Filter",
+          "columns": [
+            "Drip",
+            "French press",
+            "Chemex"
+          ],
+          "rows": [
+            {
+              "label": "NB",
+              "cells": [
+                "drip-coffee-nb",
+                "french-press-nb",
+                "chemex-nb"
+              ]
+            },
+            {
+              "label": "Peru",
+              "cells": [
+                "drip-coffee-peru",
+                "french-press-peru",
+                "chemex-peru-organic"
+              ]
+            },
+            {
+              "label": "Guatemala",
+              "cells": [
+                "drip-coffee-guatemala",
+                "french-press-guatemala",
+                "chemex-guatemala"
+              ]
+            },
+            {
+              "label": "Nicaragua",
+              "cells": [
+                "drip-coffee-nicaragua",
+                "french-press-nicaragua",
+                "chemex-nicaragua"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "extras",
+          "title": "Add to any drink",
+          "items": [
+            "almond-milk",
+            "extra-milk",
+            "extra-shot",
+            "coconut-milk",
+            "oat-milk",
+            "extra-baileys",
+            "vanilla-syrup",
+            "caramel-syrup",
+            "pumpkin-spice-syrup",
+            "gingerbread-syrup",
+            "rose-syrup",
+            "lavender-syrup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cakes",
+      "title": "Cake and cookies",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "cake-of-the-day",
+            "poppy-lemon-cake",
+            "banana-bread-cake",
+            "chocolate-chip-cookies",
+            "double-chocolate-cookies",
+            "red-velvet-cookies",
+            "ice-cream-scoop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "title": "Breakfast",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "croissant-thyme",
+            "croissant-cheese",
+            "croissant-chocolate",
+            "breakfast-tray"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matcha-tea",
+      "title": "Matcha and tea",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "organic-matcha-powder",
+            "neighborhood-balance",
+            "scents-and-secrets",
+            "balance",
+            "matcha-berries",
+            "black-tea",
+            "matte-verbena",
+            "gemayze-infusion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juices-smoothies",
+      "title": "Juices and smoothies",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "fresh-orange-juice",
+            "neighborhood-sunshine",
+            "summer-berries",
+            "lemonade",
+            "very-berry-lemonade",
+            "strawberry-banana-smoothie",
+            "chocolate-smoothie",
+            "peanut-butter-smoothie",
+            "choco-peanut-butter-smoothie",
+            "green-goddess-smoothie",
+            "vegan-bliss-smoothie",
+            "matcha-smoothie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wine-beer",
+      "title": "Wine, beer and coffee cocktails",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "red-wine-glass",
+            "the-butterfly-chaser-red-bottle",
+            "white-wine-glass",
+            "beirut-beer",
+            "beirut-beer-light",
+            "espresso-martini",
+            "salted-caramel-espresso-martini",
+            "irish-coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beans",
+      "title": "Beans to take home",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "peru-organic-250-g",
+            "guatemala-250-g",
+            "edio-miranda-250-g",
+            "nicaragua-250-g",
+            "cerrado-250-g",
+            "neighborhood-blend-250-g"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "file": "coffee-espresso.png",
+    "width": 311,
+    "height": 327,
+    "itemId": "espresso",
+    "alt": "Espresso in a turquoise cup, from above",
+    "use": "hero",
+    "background": "#3eb2b1",
+    "ink": "#000000"
+  },
+  {
+    "file": "coffee-cortado.png",
+    "width": 311,
+    "height": 327,
+    "itemId": "cortado",
+    "alt": "Cortado in a navy cup, from above",
+    "use": "hero",
+    "background": "#8b5b45",
+    "ink": "#ffffff"
+  },
+  {
+    "file": "coffee-americano.png",
+    "width": 311,
+    "height": 327,
+    "itemId": null,
+    "alt": "Americano in a navy cup, from above",
+    "use": "hero",
+    "background": "#91e4f8",
+    "ink": "#000000"
+  },
+  {
+    "file": "coffee-flat-white.png",
+    "width": 311,
+    "height": 327,
+    "itemId": "flat-white",
+    "alt": "Flat white in a white cup, from above",
+    "use": "hero",
+    "background": "#c4956d",
+    "ink": "#000000"
+  },
+  {
+    "file": "coffee-cappuccino.png",
+    "width": 311,
+    "height": 327,
+    "itemId": "cappuccino",
+    "alt": "Cappuccino in a pink cup, from above",
+    "use": "hero",
+    "background": "#98295f",
+    "ink": "#ffffff"
+  },
+  {
+    "file": "coffee-macchiato.png",
+    "width": 311,
+    "height": 327,
+    "itemId": null,
+    "alt": "Macchiato in a pale green cup, from above",
+    "use": "spare: a plain macchiato is not on the menu",
+    "background": "#183d71",
+    "ink": "#ffffff"
+  },
+  {
+    "file": "honey-cake-tea.png",
+    "width": 387,
+    "height": 517,
+    "itemId": null,
+    "alt": "Slice of layered cake with a pot of tea",
+    "use": "menu: cake and cookies"
+  },
+  {
+    "file": "croissant.png",
+    "width": 387,
+    "height": 517,
+    "itemId": null,
+    "alt": "Croissant on a striped plate",
+    "use": "menu: breakfast"
+  },
+  {
+    "file": "teapots-coffee-tray.png",
+    "width": 365,
+    "height": 517,
+    "itemId": null,
+    "alt": "Two iron teapots and coffee on a brass tray",
+    "use": "menu: matcha and tea"
+  },
+  {
+    "file": "lemon-drink.png",
+    "width": 387,
+    "height": 440,
+    "itemId": null,
+    "alt": "Iced drink with a slice of lemon",
+    "use": "menu: juices and smoothies"
+  },
+  {
+    "file": "shopfront-cup.png",
+    "width": 387,
+    "height": 517,
+    "itemId": null,
+    "alt": "Takeaway cup held up in front of the café",
+    "use": "visit"
+  },
+  {
+    "file": "interior-shelves.png",
+    "width": 387,
+    "height": 441,
+    "itemId": null,
+    "alt": "Teal bookshelves and bench seating inside the café",
+    "use": "visit, second choice"
+  },
+  {
+    "file": "cakes-from-above.png",
+    "width": 387,
+    "height": 517,
+    "itemId": null,
+    "alt": "Two slices of cake and coffees on a round table",
+    "use": "spare"
+  },
+  {
+    "file": "honey-cake-coffee.png",
+    "width": 387,
+    "height": 441,
+    "itemId": null,
+    "alt": "Layered cake and a coffee, from above",
+    "use": "spare"
+  },
+  {
+    "file": "takeaway-cup.png",
+    "width": 387,
+    "height": 517,
+    "itemId": null,
+    "alt": "Illustrated takeaway cup standing in ground coffee",
+    "use": "spare"
+  }
+]

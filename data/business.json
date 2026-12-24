@@ -1,0 +1,19 @@
+{
+  "name": "Neighbourhood",
+  "instagramHandle": "neighbourhoodbeirut",
+  "instagramUrl": "https://www.instagram.com/neighbourhoodbeirut/",
+  "bioLine": "Coffee, cake & chitchats.",
+  "address": "267 Gouraud Street, Gemmayze, Beirut, Lebanon",
+  "phoneDisplay": "01 446 184",
+  "phoneHref": "tel:+9611446184",
+  "email": "neighbourhoodbeirut@gmail.com",
+  "timezone": "Asia/Beirut",
+  "hours": { "days": "Every day", "open": "08:00", "close": "20:00" },
+  "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Neighbourhood%2C%20Gouraud%20Street%2C%20Beirut&destination_place_id=ChIJO14kVgQXHxURwTBpMCoOZYU",
+  "menuSourceUrl": "https://menu.omegasoftware.ca/blackwine",
+  "wholeCakeEnquiry": {
+    "enabled": false,
+    "reason": "No evidence found that the cafe sells whole cakes. Set to true only after the cafe confirms.",
+    "sendTo": "neighbourhoodbeirut@gmail.com"
+  }
+}
